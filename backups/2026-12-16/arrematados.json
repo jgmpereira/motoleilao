@@ -125132,202 +125132,6 @@
     "status_arrematado": "vendido"
   },
   {
-    "id": 77971,
-    "moto_id": 259456,
-    "valor": 19000,
-    "data_registro": "2026-12-15T16:55:32.08874+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77972,
-    "moto_id": 259457,
-    "valor": 14200,
-    "data_registro": "2026-12-15T16:55:33.825521+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77973,
-    "moto_id": 259458,
-    "valor": 4000,
-    "data_registro": "2026-12-15T16:55:35.369381+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77974,
-    "moto_id": 259459,
-    "valor": 7600,
-    "data_registro": "2026-12-15T16:55:37.006909+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77975,
-    "moto_id": 259460,
-    "valor": 7600,
-    "data_registro": "2026-12-15T16:55:38.559959+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77976,
-    "moto_id": 259461,
-    "valor": 10000,
-    "data_registro": "2026-12-15T16:55:40.392127+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77977,
-    "moto_id": 259462,
-    "valor": 6600,
-    "data_registro": "2026-12-15T16:55:42.105791+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77978,
-    "moto_id": 259463,
-    "valor": 9200,
-    "data_registro": "2026-12-15T16:55:43.771614+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77979,
-    "moto_id": 259464,
-    "valor": 14000,
-    "data_registro": "2026-12-15T16:55:45.455797+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77980,
-    "moto_id": 259467,
-    "valor": 6000,
-    "data_registro": "2026-12-15T16:55:49.160337+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77981,
-    "moto_id": 259468,
-    "valor": 7800,
-    "data_registro": "2026-12-15T16:55:51.008488+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77982,
-    "moto_id": 259474,
-    "valor": 27200,
-    "data_registro": "2026-12-15T16:55:57.710331+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77983,
-    "moto_id": 259475,
-    "valor": 1200,
-    "data_registro": "2026-12-15T16:55:59.349722+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77984,
-    "moto_id": 259465,
-    "valor": 12200,
-    "data_registro": "2026-12-15T16:56:01.095672+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77985,
-    "moto_id": 259455,
-    "valor": 8800,
-    "data_registro": "2026-12-15T16:56:02.814128+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77986,
-    "moto_id": 259649,
-    "valor": 15800,
-    "data_registro": "2026-12-15T16:56:05.879726+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77987,
-    "moto_id": 259650,
-    "valor": 11600,
-    "data_registro": "2026-12-15T16:56:07.673675+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77988,
-    "moto_id": 259651,
-    "valor": 12200,
-    "data_registro": "2026-12-15T16:56:09.316374+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77989,
-    "moto_id": 259652,
-    "valor": 6200,
-    "data_registro": "2026-12-15T16:56:11.175985+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77990,
-    "moto_id": 259653,
-    "valor": 6600,
-    "data_registro": "2026-12-15T16:56:12.669561+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77991,
-    "moto_id": 259654,
-    "valor": 9200,
-    "data_registro": "2026-12-15T16:56:14.01856+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77992,
-    "moto_id": 259655,
-    "valor": 7000,
-    "data_registro": "2026-12-15T16:56:15.580499+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77993,
-    "moto_id": 259656,
-    "valor": 6200,
-    "data_registro": "2026-12-15T16:56:17.077878+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77994,
-    "moto_id": 259657,
-    "valor": 7600,
-    "data_registro": "2026-12-15T16:56:18.616894+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77995,
-    "moto_id": 259658,
-    "valor": 8200,
-    "data_registro": "2026-12-15T16:56:20.095679+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77996,
-    "moto_id": 259659,
-    "valor": 14000,
-    "data_registro": "2026-12-15T16:56:21.492478+00:00",
-    "status_arrematado": "condicional"
-  },
-  {
-    "id": 77997,
-    "moto_id": 259660,
-    "valor": 11400,
-    "data_registro": "2026-12-15T16:56:23.06581+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
-    "id": 77998,
-    "moto_id": 259662,
-    "valor": 5400,
-    "data_registro": "2026-12-15T16:56:27.783889+00:00",
-    "status_arrematado": "vendido"
-  },
-  {
     "id": 53344,
     "moto_id": 185499,
     "valor": 7800,
@@ -145215,73 +145019,409 @@
     "status_arrematado": "vendido"
   },
   {
-    "id": 77999,
+    "id": 78067,
+    "moto_id": 259456,
+    "valor": 19000,
+    "data_registro": "2026-12-16T10:14:59.085061+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78068,
+    "moto_id": 259457,
+    "valor": 14200,
+    "data_registro": "2026-12-16T10:15:00.995586+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78069,
+    "moto_id": 259458,
+    "valor": 4000,
+    "data_registro": "2026-12-16T10:15:02.982544+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78070,
+    "moto_id": 259459,
+    "valor": 7600,
+    "data_registro": "2026-12-16T10:15:04.870756+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78071,
+    "moto_id": 259460,
+    "valor": 7600,
+    "data_registro": "2026-12-16T10:15:06.748495+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78072,
+    "moto_id": 259461,
+    "valor": 10000,
+    "data_registro": "2026-12-16T10:15:08.552555+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78073,
+    "moto_id": 259462,
+    "valor": 6600,
+    "data_registro": "2026-12-16T10:15:10.294214+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78074,
+    "moto_id": 259463,
+    "valor": 9200,
+    "data_registro": "2026-12-16T10:15:12.092762+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78075,
+    "moto_id": 259464,
+    "valor": 14000,
+    "data_registro": "2026-12-16T10:15:13.954559+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78076,
+    "moto_id": 259467,
+    "valor": 6000,
+    "data_registro": "2026-12-16T10:15:17.282756+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78077,
+    "moto_id": 259468,
+    "valor": 7800,
+    "data_registro": "2026-12-16T10:15:19.078658+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78078,
+    "moto_id": 259474,
+    "valor": 27200,
+    "data_registro": "2026-12-16T10:15:27.050563+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78079,
+    "moto_id": 259475,
+    "valor": 1200,
+    "data_registro": "2026-12-16T10:15:28.714722+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78080,
+    "moto_id": 259465,
+    "valor": 12200,
+    "data_registro": "2026-12-16T10:15:30.42391+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78081,
+    "moto_id": 259455,
+    "valor": 8800,
+    "data_registro": "2026-12-16T10:15:32.314375+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78082,
+    "moto_id": 259649,
+    "valor": 15800,
+    "data_registro": "2026-12-16T10:16:20.514202+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78083,
+    "moto_id": 259650,
+    "valor": 11600,
+    "data_registro": "2026-12-16T10:16:22.427323+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78084,
+    "moto_id": 259651,
+    "valor": 12200,
+    "data_registro": "2026-12-16T10:16:24.165318+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78085,
+    "moto_id": 259652,
+    "valor": 6200,
+    "data_registro": "2026-12-16T10:16:26.114989+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78086,
+    "moto_id": 259653,
+    "valor": 6600,
+    "data_registro": "2026-12-16T10:16:27.886299+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78087,
+    "moto_id": 259654,
+    "valor": 9200,
+    "data_registro": "2026-12-16T10:16:29.542474+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78088,
+    "moto_id": 259655,
+    "valor": 7000,
+    "data_registro": "2026-12-16T10:16:31.174142+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78089,
+    "moto_id": 259656,
+    "valor": 6200,
+    "data_registro": "2026-12-16T10:16:32.950558+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78090,
+    "moto_id": 259657,
+    "valor": 7600,
+    "data_registro": "2026-12-16T10:16:34.643708+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78091,
+    "moto_id": 259658,
+    "valor": 8200,
+    "data_registro": "2026-12-16T10:16:36.289749+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78092,
+    "moto_id": 259659,
+    "valor": 14000,
+    "data_registro": "2026-12-16T10:16:37.940111+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78093,
+    "moto_id": 259660,
+    "valor": 11400,
+    "data_registro": "2026-12-16T10:16:39.777054+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78094,
+    "moto_id": 259662,
+    "valor": 5400,
+    "data_registro": "2026-12-16T10:16:42.846008+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78095,
     "moto_id": 259663,
     "valor": 14000,
-    "data_registro": "2026-12-15T16:56:29.335609+00:00",
+    "data_registro": "2026-12-16T10:16:44.61455+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78000,
+    "id": 78096,
     "moto_id": 259664,
     "valor": 4400,
-    "data_registro": "2026-12-15T16:56:31.035699+00:00",
+    "data_registro": "2026-12-16T10:16:46.274888+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78001,
+    "id": 78097,
     "moto_id": 259665,
     "valor": 7200,
-    "data_registro": "2026-12-15T16:56:32.532949+00:00",
+    "data_registro": "2026-12-16T10:16:48.374455+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78002,
+    "id": 78098,
     "moto_id": 259666,
     "valor": 3600,
-    "data_registro": "2026-12-15T16:56:34.164822+00:00",
+    "data_registro": "2026-12-16T10:16:50.414874+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78003,
+    "id": 78099,
     "moto_id": 259667,
     "valor": 13400,
-    "data_registro": "2026-12-15T16:56:35.616254+00:00",
+    "data_registro": "2026-12-16T10:16:52.116668+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78004,
+    "id": 78100,
     "moto_id": 259670,
     "valor": 6400,
-    "data_registro": "2026-12-15T16:56:37.205853+00:00",
+    "data_registro": "2026-12-16T10:16:53.979114+00:00",
     "status_arrematado": "condicional"
   },
   {
-    "id": 78005,
-    "moto_id": 259668,
-    "valor": 13000,
-    "data_registro": "2026-12-15T16:56:59.528081+00:00",
+    "id": 78101,
+    "moto_id": 259677,
+    "valor": 8800,
+    "data_registro": "2026-12-16T10:16:57.256147+00:00",
     "status_arrematado": "vendido"
   },
   {
-    "id": 78006,
+    "id": 78102,
+    "moto_id": 259678,
+    "valor": 3600,
+    "data_registro": "2026-12-16T10:16:59.077947+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78103,
+    "moto_id": 259681,
+    "valor": 3600,
+    "data_registro": "2026-12-16T10:17:02.249992+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78104,
+    "moto_id": 259682,
+    "valor": 300,
+    "data_registro": "2026-12-16T10:17:04.123798+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78105,
+    "moto_id": 259683,
+    "valor": 800,
+    "data_registro": "2026-12-16T10:17:05.920268+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78106,
+    "moto_id": 259684,
+    "valor": 800,
+    "data_registro": "2026-12-16T10:17:07.540711+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78107,
+    "moto_id": 259685,
+    "valor": 900,
+    "data_registro": "2026-12-16T10:17:09.124453+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78108,
+    "moto_id": 259687,
+    "valor": 2000,
+    "data_registro": "2026-12-16T10:17:10.844999+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78109,
+    "moto_id": 259691,
+    "valor": 4800,
+    "data_registro": "2026-12-16T10:17:12.444024+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78110,
+    "moto_id": 259692,
+    "valor": 12800,
+    "data_registro": "2026-12-16T10:17:13.99379+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78111,
+    "moto_id": 259693,
+    "valor": 7200,
+    "data_registro": "2026-12-16T10:17:15.802771+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78112,
+    "moto_id": 259694,
+    "valor": 6600,
+    "data_registro": "2026-12-16T10:17:17.349135+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78113,
+    "moto_id": 259668,
+    "valor": 13000,
+    "data_registro": "2026-12-16T10:17:19.135727+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78114,
     "moto_id": 259669,
     "valor": 8000,
-    "data_registro": "2026-12-15T16:57:01.103544+00:00",
+    "data_registro": "2026-12-16T10:17:20.948263+00:00",
     "status_arrematado": "condicional"
   },
   {
-    "id": 78007,
+    "id": 78115,
+    "moto_id": 259675,
+    "valor": 6400,
+    "data_registro": "2026-12-16T10:17:22.591398+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78116,
+    "moto_id": 259676,
+    "valor": 5600,
+    "data_registro": "2026-12-16T10:17:24.44264+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78117,
+    "moto_id": 259686,
+    "valor": 800,
+    "data_registro": "2026-12-16T10:17:25.982921+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78118,
+    "moto_id": 259688,
+    "valor": 2800,
+    "data_registro": "2026-12-16T10:17:27.522231+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78119,
     "moto_id": 259671,
     "valor": 8200,
-    "data_registro": "2026-12-15T16:57:09.479311+00:00",
+    "data_registro": "2026-12-16T10:17:29.212333+00:00",
     "status_arrematado": "condicional"
   },
   {
-    "id": 78008,
+    "id": 78120,
+    "moto_id": 259672,
+    "valor": 9600,
+    "data_registro": "2026-12-16T10:17:31.136416+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78121,
+    "moto_id": 259690,
+    "valor": 6200,
+    "data_registro": "2026-12-16T10:17:32.872461+00:00",
+    "status_arrematado": "condicional"
+  },
+  {
+    "id": 78122,
     "moto_id": 259648,
     "valor": 15200,
-    "data_registro": "2026-12-15T16:57:13.529719+00:00",
+    "data_registro": "2026-12-16T10:17:34.584862+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78123,
+    "moto_id": 259674,
+    "valor": 7800,
+    "data_registro": "2026-12-16T10:17:36.313806+00:00",
+    "status_arrematado": "vendido"
+  },
+  {
+    "id": 78124,
+    "moto_id": 259679,
+    "valor": 8400,
+    "data_registro": "2026-12-16T10:17:38.107308+00:00",
     "status_arrematado": "vendido"
   },
   {
